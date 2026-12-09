@@ -1,0 +1,17 @@
+{
+  "fileName": "PawDay-debug-2026-12-10.apk",
+  "bytes": 2571310,
+  "sha256": "cde667645686397a02db76496aa642933bdd15616cf5085a26b05a4d79b3a5b8",
+  "sourceCommit": "5f15ca8cbe45f10c5154ccab92823d13f1e6d784",
+  "sourceDirectory": "android-native",
+  "applicationId": "com.phocorin.pawday",
+  "versionCode": 2,
+  "versionName": "0.2.0-debug",
+  "testsPassed": 59,
+  "testsFailed": 0,
+  "lintErrors": 0,
+  "lintWarnings": 6,
+  "signatureVerified": true,
+  "familySync": false,
+  "deviceTest": "Unverified"
+}
